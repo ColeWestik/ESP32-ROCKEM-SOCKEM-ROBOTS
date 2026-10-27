@@ -1,6 +1,6 @@
 set(srcs
         "main.c"
-        "sketch.cpp")
+        "main.cpp")
 
 set(requires "bluepad32" "bluepad32_arduino" "arduino" "btstack")
 
