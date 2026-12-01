@@ -1,17 +1,17 @@
-#ifndef inputManager.h;
-#define inputManager.h;
+#pragma once
 
-struct controllerInputs
+class InputManager
 {
-    float stickX;
-    float stickY;
+    public:
+      static void ProcessGamepad(ControllerPtr ctl);
+      static float stickX;
+      static float stickY;
+      static bool buttonA;
+      static bool buttonX;
+      static bool buttonY;
+      static bool buttonB;
+      static void PlayRumble(uint16_t delayedStartMs, uint16_t durationMs, uint8_t weakMagnitude, uint8_t strongMagnitude);
 
-    bool buttonA;
-    bool buttonX;
-    bool buttonY;
-    bool buttonB;
+    private:
+      static ControllerPtr activeCtl;
 };
-
-
-
-#endif

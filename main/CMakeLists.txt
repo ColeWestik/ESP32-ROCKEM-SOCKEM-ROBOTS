@@ -1,6 +1,8 @@
 set(srcs
         "main.c"
-        "main.cpp")
+        "main.cpp"
+        "InputManager.cpp"
+        "movement.cpp")
 
 set(requires "bluepad32" "bluepad32_arduino" "arduino" "btstack")
 
