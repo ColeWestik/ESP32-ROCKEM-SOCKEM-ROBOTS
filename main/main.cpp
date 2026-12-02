@@ -2,6 +2,8 @@
 #include <Arduino.h>
 #include <Bluepad32.h>
 #include <InputManager.h>
+#include <movement.h>
+
 
 ControllerPtr myControllers[BP32_MAX_CONTROLLERS];
 
@@ -45,6 +47,8 @@ void setup() {
 
     // Optional: Enable virtual devices so DS4/DualSense touchpads appear as a separate Mouse
     BP32.enableVirtualDevice(false);
+
+    movement::Init();
 }
 
 void loop() {
